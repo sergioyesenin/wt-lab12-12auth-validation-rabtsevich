@@ -1,0 +1,17 @@
+@page
+@model ProfileModel
+@{
+    ViewData["Title"] = "Личный кабинет";
+}
+
+<div class="container py-5">
+    <div class="card shadow-sm mx-auto col-md-7 col-lg-5">
+        <div class="card-body p-4">
+            <h1 class="h3 mb-3">Личный кабинет</h1>
+            <p>Вы вошли как <strong>@Model.UserLogin</strong>.</p>
+            <form method="post">
+                <button type="submit" class="btn btn-outline-secondary">Выйти</button>
+            </form>
+        </div>
+    </div>
+</div>
